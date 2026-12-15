@@ -1,26 +1,71 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f6f8fc;
+  --foreground: #101a35;
+  --navy-950: #0b1430;
+  --navy-900: #132048;
+  --navy-800: #1c2e63;
+  --navy-700: #283f80;
+  --gold-600: #b8740e;
+  --gold-500: #df9826;
+  --gold-400: #f0b44a;
+  --gold-100: #fdf3df;
+  --border-subtle: #dfe5f0;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-navy-950: var(--navy-950);
+  --color-navy-900: var(--navy-900);
+  --color-navy-800: var(--navy-800);
+  --color-navy-700: var(--navy-700);
+  --color-gold-600: var(--gold-600);
+  --color-gold-500: var(--gold-500);
+  --color-gold-400: var(--gold-400);
+  --color-gold-100: var(--gold-100);
+  --font-sans: var(--font-cairo), "Segoe UI", Tahoma, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
+  background-color: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-cairo), "Segoe UI", Tahoma, sans-serif;
+  overflow-x: hidden;
+}
+
+::selection {
+  background-color: #df9826;
+  color: #0b1430;
+}
+
+/* Subtle architectural logistics grid patterns */
+.bg-logistics-grid {
+  background-image: linear-gradient(
+      to right,
+      rgba(19, 32, 72, 0.045) 1px,
+      transparent 1px
+    ),
+    linear-gradient(to bottom, rgba(19, 32, 72, 0.045) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+.bg-navy-grid {
+  background-image: linear-gradient(
+      to right,
+      rgba(223, 152, 38, 0.075) 1px,
+      transparent 1px
+    ),
+    linear-gradient(to bottom, rgba(223, 152, 38, 0.075) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
 }

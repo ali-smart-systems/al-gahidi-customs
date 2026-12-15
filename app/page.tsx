@@ -31,9 +31,9 @@ import {
 
 export const metadata: Metadata = buildPageMetadata({
   title:
-    "الجهيدي للتخليص الجمركي | أفضل مخلص جمركي في ميناء الحديدة والصليف ومطار صنعاء",
+    "الجهيدي للتخليص الجمركي | تخليص الأدوية ومستلزمات الأسنان ومواد البناء في ميناء الحديدة وصنعاء",
   description:
-    "مكتب الجهيدي للتخليص الجمركي ولخدمات اللوجستية المتكاملة (Al-Gahidi Customs Clearance) في الحديدة - شارع الميناء: تخليص جمركي، مخلص جمركي، تخليص حاويات، بيانات وتصاريح وإعفاءات، ورسوم التعرفة الجمركية في ميناء الحديدة وميناء الصليف ومطار صنعاء الدولي والمراكز الجمركية.",
+    "مكتب الجهيدي للتخليص الجمركي ولخدمات اللوجستية المتكاملة (Al-Gahidi Customs Clearance) في الحديدة - شارع الميناء: تخليص جمركي، تخليص الأدوية والمستلزمات الطبية ومستلزمات طب الأسنان، وتخليص مواد البناء والحديد والخشب والمصنعات والحاويات في ميناء الحديدة وميناء الصليف ومطار صنعاء الدولي والمراكز الجمركية.",
   path: "/",
 });
 
@@ -42,13 +42,25 @@ const HOME_FAQS: PageFaqItem[] = [
     question:
       "كيف أتواصل مع أفضل مخلص جمركي وأحصل على أرقام مخلصين جمركيين معتمدين في الحديدة وصنعاء؟",
     answer:
-      "يوفر مكتب الجهيدي للتخليص الجمركي خمسة خطوط اتصال ومراسلة عبر واتساب تعمل مباشرة لخدمة المستوردين والتجار: 777131442، 781131442، 781534442، 778365758، 777741369 (بمفتاح اليمن 967+). يقع مقرنا الرئيسي في الحديدة - شارع الميناء وتنتشر فروعنا ومناديبنا في ميناء الحديدة وميناء الصليف ومطار صنعاء الدولي والمراكز الجمركية المعتمدة.",
+      "يوفر مكتب الجهيدي للتخليص الجمركي ستة خطوط اتصال ومراسلة عبر واتساب تعمل مباشرة لخدمة المستوردين والتجار: 777131442، 781131442، 781534442، 778365758، 777741369، و775438104 (بمفتاح اليمن 967+). يقع مقرنا الرئيسي في الحديدة - شارع الميناء وتنتشر فروعنا ومناديبنا في ميناء الحديدة وميناء الصليف ومطار صنعاء الدولي والمراكز الجمركية المعتمدة.",
+  },
+  {
+    question:
+      "هل يتخصص مكتب الجهيدي في تخليص الأدوية والمستلزمات الطبية ومستلزمات طب الأسنان؟",
+    answer:
+      "نعم، يُعد تخليص الأدوية والمستلزمات الطبية ومستلزمات وأجهزة طب الأسنان من أبرز تخصصاتنا الأكثر طلباً في مطار صنعاء الدولي وميناء الحديدة والمراكز الجمركية، حيث نتابع تصاريح الهيئة العليا للأدوية والمستلزمات الطبية، ونحافظ على سلسلة التبريد للشحنات المبردة، وننجز الإفراج الجمركي بأقصى سرعة ممكنة.",
+  },
+  {
+    question:
+      "هل تخلصون شحنات مواد البناء والحديد والخشب والمصنعات في ميناء الحديدة وميناء الصليف؟",
+    answer:
+      "نعم، نمتلك خبرة ميدانية واسعة في تخليص مواد البناء والحديد والخشب والألواح والمصنعات المعدنية والإنشائية ومواد التشطيب سواء عبر الحاويات أو البضائع السائبة، مع استكمال تقارير المواصفات والمقاييس وتنسيق النقل الثقيل من ميناء الحديدة وميناء الصليف إلى الحديدة وصنعاء وذمار وإب وتعز وحجة وعمران.",
   },
   {
     question:
       "ما هي أبرز الخدمات التي يقدمها مكتب الجهيدي للتخليص الجمركي ولخدمات اللوجستية المتكاملة؟",
     answer:
-      "نقدم باقة شاملة من الخدمات الجمركية واللوجستية تشمل: تخليص الحاويات الجافة والمبردة، تخليص البضائع السائبة والصب، إعداد البيانات الجمركية واستخراج التصاريح والإعفاءات وشهادات المنشأ، استشارات الرسوم والتعرفة الجمركية وتبنيد HS Code، وخدمات الاستيراد والتصدير والترانزيت والنقل اللوجستي إلى الحديدة وصنعاء وذمار وإب وتعز وحجة وعمران.",
+      "نقدم باقة شاملة من الخدمات الجمركية واللوجستية تشمل: تخليص الأدوية والمستلزمات الطبية ومستلزمات طب الأسنان، تخليص مواد البناء والحديد والخشب والمصنعات، تخليص الحاويات الجافة والمبردة، إعداد البيانات الجمركية واستخراج التصاريح والإعفاءات وشهادات المنشأ، استشارات الرسوم والتعرفة الجمركية وتبنيد HS Code، وخدمات الاستيراد والتصدير والترانزيت والنقل اللوجستي.",
   },
   {
     question:
@@ -151,8 +163,16 @@ export default function HomePage() {
                 <p className="max-w-2xl text-sm leading-8 text-slate-600 sm:text-base">
                   بصفتنا شركة تخليص جمركي ووكيل جمركي ووسيط جمركي معتمد لدى{" "}
                   <strong className="text-[#132048]">الجمارك اليمنية</strong>،
-                  ندير كافة خدمات التخليص الجمركي والمعاملات الجمركية من مقرنا
-                  الرئيسي في{" "}
+                  ندير كافة خدمات التخليص الجمركي والمعاملات الجمركية — مع تخصص
+                  متقدم في{" "}
+                  <strong className="text-[#132048]">
+                    تخليص الأدوية والمستلزمات الطبية ومستلزمات طب الأسنان
+                  </strong>{" "}
+                  و
+                  <strong className="text-[#132048]">
+                    تخليص مواد البناء والحديد والخشب والمصنعات
+                  </strong>{" "}
+                  — من مقرنا الرئيسي في{" "}
                   <strong className="text-[#132048]">
                     الحديدة - شارع الميناء
                   </strong>{" "}
@@ -161,8 +181,7 @@ export default function HomePage() {
                     ميناء الحديدة، ميناء الصليف، مطار صنعاء الدولي، والمراكز
                     الجمركية
                   </strong>{" "}
-                  مع توصيل ونقل لوجستي يخدم التجار في الحديدة وصنعاء وذمار وإب
-                  وتعز وحجة وعمران.
+                  لخدمة التجار في الحديدة وصنعاء وذمار وإب وتعز وحجة وعمران.
                 </p>
 
                 {/* Primary Hero CTAs */}
@@ -256,8 +275,10 @@ export default function HomePage() {
                         {PHONE_CONTACTS.map((phone, idx) => (
                           <div
                             key={phone.local}
-                            className={`flex items-center justify-between rounded-xl border border-white/10 bg-[#132048]/80 px-3 py-2 ${
-                              idx === 0 ? "sm:col-span-2 border-[#df9826]/50" : ""
+                            className={`flex items-center justify-between rounded-xl border bg-[#132048]/80 px-3 py-2 ${
+                              idx === 0
+                                ? "border-[#df9826]/60"
+                                : "border-white/10"
                             }`}
                           >
                             <a
@@ -331,7 +352,7 @@ export default function HomePage() {
             </div>
             <div className="rounded-2xl border border-white/10 bg-white/5 p-4">
               <p className="font-mono text-2xl font-black text-[#f0b44a] sm:text-3xl">
-                05
+                06
               </p>
               <p className="mt-1 text-xs font-bold text-white sm:text-sm">
                 خطوط اتصال وواتساب مباشرة
@@ -362,6 +383,172 @@ export default function HomePage() {
                 تسليم أصول البيانات والسندات الرسمية
               </p>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 2B. TOP-DEMAND SPECIALIZATIONS SHOWCASE */}
+      <section
+        id="specializations"
+        className="border-b border-[#dfe5f0] bg-white py-14"
+      >
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="mb-8 flex flex-col justify-between gap-4 md:flex-row md:items-end">
+            <div>
+              <span className="inline-flex items-center gap-2 rounded-full bg-[#fdf3df] px-3.5 py-1 text-xs font-extrabold text-[#9a5f08]">
+                <ShieldCheckIcon className="h-3.5 w-3.5" />
+                <span>التخصصات الأكثر طلباً في مكتب الجهيدي</span>
+              </span>
+              <h2 className="mt-3 text-2xl font-black text-[#132048] sm:text-3xl">
+                خبرة متخصصة في القطاعات الطبية والإنشائية
+              </h2>
+            </div>
+            <p className="max-w-xl text-sm leading-7 text-slate-600">
+              مسارات تخليص جمركي مخصصة لأكثر الشحنات حساسيةً وطلباً في ميناء
+              الحديدة وميناء الصليف ومطار صنعاء الدولي والمراكز الجمركية
+              المعتمدة.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
+            {/* Specialty 1: Medical, Pharma & Dental */}
+            <article className="flex flex-col justify-between rounded-3xl border-2 border-[#132048]/15 bg-gradient-to-b from-[#f8fafe] to-white p-6 shadow-sm transition hover:border-[#df9826] hover:shadow-lg sm:p-7">
+              <div>
+                <div className="flex items-center justify-between gap-3">
+                  <span className="rounded-lg bg-[#132048] px-3 py-1 text-xs font-extrabold text-[#f0b44a]">
+                    تخصص طبي ودوائي عاجل
+                  </span>
+                  <span className="font-mono text-xs font-bold text-slate-500">
+                    SPEC-01
+                  </span>
+                </div>
+                <h3 className="mt-4 text-xl font-black text-[#132048] sm:text-2xl">
+                  تخليص الأدوية والمستلزمات الطبية ومستلزمات طب الأسنان
+                </h3>
+                <p className="mt-3 text-sm leading-7 text-slate-600">
+                  مسار أولوية قصوى لتخليص شحنات الأدوية والمستحضرات الصيدلانية
+                  والمستلزمات والأجهزة الطبية ومستلزمات ومواد وأجهزة عيادات
+                  ومختبرات طب الأسنان عبر{" "}
+                  <strong className="text-[#132048]">
+                    مطار صنعاء الدولي وميناء الحديدة والمراكز الجمركية
+                  </strong>
+                  .
+                </p>
+                <ul className="mt-4 space-y-2 border-t border-slate-200/80 pt-4 text-xs font-bold text-[#132048] sm:text-sm">
+                  <li className="flex items-start gap-2">
+                    <CheckCircleIcon className="mt-0.5 h-4 w-4 shrink-0 text-[#df9826]" />
+                    <span>
+                      متابعة تصاريح الهيئة العليا للأدوية والمستلزمات الطبية
+                      وشهادات التحليل والمطابقة
+                    </span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <CheckCircleIcon className="mt-0.5 h-4 w-4 shrink-0 text-[#df9826]" />
+                    <span>
+                      حماية سلسلة التبريد للحاويات المبردة (Reefer) والشحنات
+                      الجوية الحساسة للحرارة
+                    </span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <CheckCircleIcon className="mt-0.5 h-4 w-4 shrink-0 text-[#df9826]" />
+                    <span>
+                      تخليص مستلزمات طب الأسنان، الزرعات، كراسي وأجهزة العيادات،
+                      ومواد المعامل والمستشفيات
+                    </span>
+                  </li>
+                </ul>
+              </div>
+              <div className="mt-6 flex flex-wrap items-center gap-3 pt-2">
+                <a
+                  href={buildWhatsAppUrl(
+                    "السلام عليكم، أتواصل مع مكتب الجهيدي للتخليص الجمركي بخصوص تخصص: تخليص الأدوية والمستلزمات الطبية ومستلزمات طب الأسنان.",
+                    "967775438104"
+                  )}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 rounded-xl bg-[#df9826] px-4 py-2.5 text-xs font-black text-[#0b1430] transition hover:bg-[#c27e12] hover:text-white sm:text-sm"
+                >
+                  <WhatsAppIcon className="h-4 w-4" />
+                  <span>واتساب تخليص الأدوية والأسنان</span>
+                </a>
+                <Link
+                  href="/ports/sanaa-airport"
+                  className="inline-flex items-center gap-1.5 rounded-xl border border-[#132048]/20 bg-white px-4 py-2.5 text-xs font-extrabold text-[#132048] transition hover:bg-[#132048] hover:text-white sm:text-sm"
+                >
+                  <span>الشحن الجوي ومطار صنعاء</span>
+                  <ArrowLeftIcon className="h-4 w-4" />
+                </Link>
+              </div>
+            </article>
+
+            {/* Specialty 2: Building Materials, Steel, Wood & Manufactured Goods */}
+            <article className="flex flex-col justify-between rounded-3xl border-2 border-[#132048]/15 bg-gradient-to-b from-[#f8fafe] to-white p-6 shadow-sm transition hover:border-[#df9826] hover:shadow-lg sm:p-7">
+              <div>
+                <div className="flex items-center justify-between gap-3">
+                  <span className="rounded-lg bg-[#132048] px-3 py-1 text-xs font-extrabold text-[#f0b44a]">
+                    تخصص إنشائي وتجاري ثقيل
+                  </span>
+                  <span className="font-mono text-xs font-bold text-slate-500">
+                    SPEC-02
+                  </span>
+                </div>
+                <h3 className="mt-4 text-xl font-black text-[#132048] sm:text-2xl">
+                  تخليص مواد البناء والحديد والخشب والمصنعات
+                </h3>
+                <p className="mt-3 text-sm leading-7 text-slate-600">
+                  تخليص جمركي سريع ومنظّم لشحنات مواد البناء والحديد والأخشاب
+                  والمصنعات المعدنية والإنشائية ومواد التشطيب عبر{" "}
+                  <strong className="text-[#132048]">
+                    ميناء الحديدة وميناء الصليف والمراكز الجمركية المعتمدة
+                  </strong>
+                  ، مع تنسيق النقل الثقيل للمستودعات.
+                </p>
+                <ul className="mt-4 space-y-2 border-t border-slate-200/80 pt-4 text-xs font-bold text-[#132048] sm:text-sm">
+                  <li className="flex items-start gap-2">
+                    <CheckCircleIcon className="mt-0.5 h-4 w-4 shrink-0 text-[#df9826]" />
+                    <span>
+                      تخليص حديد التسليح، الألواح والأنابيب المعدنية، الأخشاب،
+                      الـ MDF، والسيراميك ومواد السباكة
+                    </span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <CheckCircleIcon className="mt-0.5 h-4 w-4 shrink-0 text-[#df9826]" />
+                    <span>
+                      تبنيد دقيق للتعرفة الجمركية واستكمال فحوصات الهيئة اليمنية
+                      للمواصفات والمقاييس
+                    </span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <CheckCircleIcon className="mt-0.5 h-4 w-4 shrink-0 text-[#df9826]" />
+                    <span>
+                      تفادي غرامات الأرضيات وتنسيق التريلات والنقل المباشر إلى
+                      الحديدة وصنعاء وذمار وإب وتعز وحجة وعمران
+                    </span>
+                  </li>
+                </ul>
+              </div>
+              <div className="mt-6 flex flex-wrap items-center gap-3 pt-2">
+                <a
+                  href={buildWhatsAppUrl(
+                    "السلام عليكم، أتواصل مع مكتب الجهيدي للتخليص الجمركي بخصوص تخصص: تخليص مواد البناء والحديد والخشب والمصنعات.",
+                    "967775438104"
+                  )}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 rounded-xl bg-[#df9826] px-4 py-2.5 text-xs font-black text-[#0b1430] transition hover:bg-[#c27e12] hover:text-white sm:text-sm"
+                >
+                  <WhatsAppIcon className="h-4 w-4" />
+                  <span>واتساب تخليص مواد البناء والحديد</span>
+                </a>
+                <Link
+                  href="/ports/hodeidah"
+                  className="inline-flex items-center gap-1.5 rounded-xl border border-[#132048]/20 bg-white px-4 py-2.5 text-xs font-extrabold text-[#132048] transition hover:bg-[#132048] hover:text-white sm:text-sm"
+                >
+                  <span>تخليص ميناء الحديدة</span>
+                  <ArrowLeftIcon className="h-4 w-4" />
+                </Link>
+              </div>
+            </article>
           </div>
         </div>
       </section>
@@ -566,8 +753,8 @@ export default function HomePage() {
             </h2>
           </div>
           <p className="max-w-lg text-sm leading-7 text-slate-600">
-            جميع الأرقام الظاهرة في شعار المكتب متاحة للاتصال المباشر والمراسلة
-            عبر واتساب بمفتاح اليمن (967+) لمتابعة معاملاتكم الجمركية.
+            جميع أرقام التواصل الرسمية الستة لمكتب الجهيدي متاحة للاتصال المباشر
+            والمراسلة عبر واتساب بمفتاح اليمن (967+) لمتابعة معاملاتكم الجمركية.
           </p>
         </div>
 

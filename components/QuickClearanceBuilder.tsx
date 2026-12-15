@@ -29,21 +29,47 @@ const SERVICE_OPTIONS = [
 ] as const;
 
 const CARGO_OPTIONS = [
+  "الأدوية والمستلزمات الطبية ومستلزمات طب الأسنان",
+  "مواد البناء والحديد والخشب والمصنعات",
   "حاوية 20 قدم",
   "حاوية 40 قدم",
   "حاوية مبردة (Reefer)",
   "بضاعة صب / سائبة (حبوب، سكر، أسمنت...)",
-  "شحن جوي / طرود عاجلة / أدوية",
+  "شحن جوي / طرود عاجلة",
   "آليات ومعدات ومركبات",
   "بضاعة تجارية مجمعة (LCL)",
 ] as const;
 
-function getRequiredDocs(port: string, service: string): string[] {
+function getRequiredDocs(
+  port: string,
+  service: string,
+  cargoType: string
+): string[] {
   const baseDocs = [
     "الفاتورة التجارية (Commercial Invoice) أو الفاتورة المبدئية",
     "قائمة التعبئة التفصيلية (Packing List)",
     "شهادة المنشأ الأصلية (Certificate of Origin)",
   ];
+
+  if (cargoType.includes("الأدوية") || cargoType.includes("الأسنان")) {
+    return [
+      port === "مطار صنعاء الدولي"
+        ? "بوليصة الشحن الجوي (AWB) وإشعار الوصول"
+        : "بوليصة الشحن البحري (B/L) وبيان سلسلة التبريد إن لزم",
+      ...baseDocs,
+      "تصريح الهيئة العليا للأدوية والمستلزمات الطبية وشهادة التحليل (COA)",
+      "تفويض رسمي لمكتب الجهيدي للتخليص الجمركي",
+    ];
+  }
+
+  if (cargoType.includes("مواد البناء") || cargoType.includes("الحديد")) {
+    return [
+      "بوليصة الشحن البحري (B/L) أو مستندات الشحن وبيان الأوزان",
+      ...baseDocs,
+      "شهادة المطابقة والمواصفات والمقاييس للأصناف الإنشائية والحديد والأخشاب والمصنعات",
+      "السجل التجاري وتفويض رسمي لمكتب الجهيدي للتخليص الجمركي",
+    ];
+  }
 
   if (port === "مطار صنعاء الدولي") {
     return [
@@ -95,7 +121,7 @@ export function QuickClearanceBuilder() {
 
   const selectedPhone =
     PHONE_CONTACTS[selectedPhoneIdx] ?? PHONE_CONTACTS[0];
-  const requiredDocs = getRequiredDocs(port, service);
+  const requiredDocs = getRequiredDocs(port, service, cargoType);
 
   const formattedMessage = [
     "السلام عليكم ورحمة الله،",

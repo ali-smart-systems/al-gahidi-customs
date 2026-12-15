@@ -47,9 +47,9 @@ export function SiteHeader() {
             </span>
           </div>
 
-          <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
-            <div className="hidden items-center gap-2 xl:flex">
-              {PHONE_CONTACTS.slice(0, 3).map((phone) => (
+          <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1">
+            <div className="hidden items-center gap-1.5 xl:flex">
+              {PHONE_CONTACTS.map((phone) => (
                 <a
                   key={phone.local}
                   href={phone.telHref}

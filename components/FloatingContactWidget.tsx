@@ -39,7 +39,7 @@ export function FloatingContactWidget() {
             </button>
           </div>
 
-          <div className="space-y-2 p-3">
+          <div className="max-h-[70vh] space-y-2 overflow-y-auto p-3">
             {PHONE_CONTACTS.map((phone) => (
               <div
                 key={phone.local}

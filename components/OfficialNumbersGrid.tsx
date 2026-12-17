@@ -10,6 +10,7 @@ import {
   PhoneIcon,
   WhatsAppIcon,
 } from "./Icons";
+import { SiteQrCode } from "./SiteQrCode";
 
 export function OfficialNumbersGrid({
   pageTitle,
@@ -118,30 +119,39 @@ export function OfficialNumbersGrid({
       </div>
 
       {!compact && (
-        <div className="flex flex-col items-start justify-between gap-4 rounded-2xl border border-[#132048]/20 bg-gradient-to-l from-[#fdf3df] to-white p-5 text-[#132048] sm:flex-row sm:items-center">
-          <div>
-            <span className="inline-flex items-center gap-1.5 rounded-md bg-[#132048] px-2.5 py-1 text-[11px] font-bold text-[#f0b44a]">
-              <MapPinIcon className="h-3.5 w-3.5" />
-              <span>المقر الرئيسي والفروع والحساب الرسمي</span>
-            </span>
-            <h4 className="mt-2.5 text-base font-black text-[#132048]">
-              {SITE_CONFIG.headquarters} — {SITE_CONFIG.branchesLabel}
-            </h4>
-            <p className="mt-1 text-xs leading-6 text-slate-600">
-              متابعة يومية في ميناء الحديدة وميناء الصليف ومطار صنعاء الدولي
-              والمراكز الجمركية لتخليص الأدوية والمستلزمات الطبية ومستلزمات طب
-              الأسنان، وتخليص مواد البناء والحديد والخشب والمصنعات وكافة البضائع.
-            </p>
+        <div className="grid grid-cols-1 gap-4 lg:grid-cols-12">
+          <div className="flex flex-col justify-between gap-4 rounded-2xl border border-[#132048]/20 bg-gradient-to-l from-[#fdf3df] to-white p-5 text-[#132048] lg:col-span-7">
+            <div>
+              <span className="inline-flex items-center gap-1.5 rounded-md bg-[#132048] px-2.5 py-1 text-[11px] font-bold text-[#f0b44a]">
+                <MapPinIcon className="h-3.5 w-3.5" />
+                <span>المقر الرئيسي والفروع والحساب الرسمي</span>
+              </span>
+              <h4 className="mt-2.5 text-base font-black text-[#132048]">
+                {SITE_CONFIG.headquarters} — {SITE_CONFIG.branchesLabel}
+              </h4>
+              <p className="mt-1 text-xs leading-6 text-slate-600">
+                متابعة يومية في ميناء الحديدة وميناء الصليف ومطار صنعاء الدولي
+                والمراكز الجمركية لتخليص الأدوية والمستلزمات الطبية ومستلزمات طب
+                الأسنان، وتخليص مواد البناء والحديد والخشب والمصنعات وكافة
+                البضائع.
+              </p>
+            </div>
+            <div>
+              <a
+                href={SITE_CONFIG.facebookUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex shrink-0 items-center justify-center gap-2 rounded-xl bg-[#132048] px-5 py-3 text-xs font-extrabold text-white transition hover:bg-[#1c2e63]"
+              >
+                <FacebookIcon className="h-4 w-4 text-[#f0b44a]" />
+                <span>زيارة صفحة فيسبوك الرسمية</span>
+              </a>
+            </div>
           </div>
-          <a
-            href={SITE_CONFIG.facebookUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex shrink-0 items-center justify-center gap-2 rounded-xl bg-[#132048] px-5 py-3 text-xs font-extrabold text-white transition hover:bg-[#1c2e63]"
-          >
-            <FacebookIcon className="h-4 w-4 text-[#f0b44a]" />
-            <span>زيارة صفحة فيسبوك الرسمية</span>
-          </a>
+
+          <div className="lg:col-span-5">
+            <SiteQrCode variant="light" size={112} />
+          </div>
         </div>
       )}
     </div>

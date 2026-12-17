@@ -14,6 +14,7 @@ import {
   PhoneIcon,
   WhatsAppIcon,
 } from "./Icons";
+import { SiteQrCode } from "./SiteQrCode";
 
 export function SiteFooter() {
   return (
@@ -174,8 +175,18 @@ export function SiteFooter() {
             </div>
           </div>
 
+          {/* Footer QR Code Quick Access Band */}
+          <div className="mt-10 border-t border-white/10 pt-8">
+            <SiteQrCode
+              variant="dark"
+              size={104}
+              title="رمز QR للوصول السريع لموقع الجهيدي للتخليص الجمركي"
+              subtitle="امسح الرمز بكاميرا الجوال أو انسخ الرابط الرسمي لمشاركته مباشرة مع التجار والمستوردين"
+            />
+          </div>
+
           {/* City Coverage Strip */}
-          <div className="mt-10 border-t border-white/10 pt-6">
+          <div className="mt-8 border-t border-white/10 pt-6">
             <div className="flex flex-col items-start justify-between gap-4 text-xs text-slate-400 sm:flex-row sm:items-center">
               <div className="flex flex-wrap items-center gap-2">
                 <span className="font-bold text-[#f0b44a]">

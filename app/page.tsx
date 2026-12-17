@@ -1,7 +1,12 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { buildHomepageJsonLd, buildPageMetadata } from "@/lib/seo";
+import {
+  HOME_METADATA_DESCRIPTION,
+  HOME_METADATA_TITLE,
+  buildHomepageJsonLd,
+  buildPageMetadata,
+} from "@/lib/seo";
 import {
   LOGO_IMAGE,
   NAV_PORTS,
@@ -30,10 +35,8 @@ import {
 } from "@/components/Icons";
 
 export const metadata: Metadata = buildPageMetadata({
-  title:
-    "الجهيدي للتخليص الجمركي | تخليص الأدوية ومستلزمات الأسنان ومواد البناء في ميناء الحديدة وصنعاء",
-  description:
-    "مكتب الجهيدي للتخليص الجمركي ولخدمات اللوجستية المتكاملة (Al-Gahidi Customs Clearance) في الحديدة - شارع الميناء: تخليص جمركي، تخليص الأدوية والمستلزمات الطبية ومستلزمات طب الأسنان، وتخليص مواد البناء والحديد والخشب والمصنعات والحاويات في ميناء الحديدة وميناء الصليف ومطار صنعاء الدولي والمراكز الجمركية.",
+  title: HOME_METADATA_TITLE,
+  description: HOME_METADATA_DESCRIPTION,
   path: "/",
 });
 

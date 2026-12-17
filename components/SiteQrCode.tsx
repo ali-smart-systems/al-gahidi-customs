@@ -4,10 +4,14 @@ import { useEffect, useRef, useState } from "react";
 import { QRCodeSVG } from "qrcode.react";
 import { SITE_CONFIG, SITE_URL } from "@/lib/site-config";
 import {
+  HOME_METADATA_DESCRIPTION,
+  HOME_METADATA_TITLE,
+} from "@/lib/seo";
+import {
   CheckCircleIcon,
   CopyIcon,
-  ExternalLinkIcon,
   QrCodeIcon,
+  ShareIcon,
 } from "./Icons";
 
 export interface SiteQrCodeProps {
@@ -22,7 +26,7 @@ export function SiteQrCode({
   url,
   variant = "light",
   title = "امسح رمز QR للوصول السريع للموقع",
-  subtitle = "شارك رابط مكتب الجهيدي للتخليص الجمركي أو افتحه مباشرة على جوالك",
+  subtitle = "شارك رابط مكتب الجهيدي للتخليص الجمركي أو انسخه مباشرة عبر جوالك",
   size = 116,
 }: SiteQrCodeProps) {
   const targetUrl = url?.trim() || SITE_URL;
@@ -60,6 +64,31 @@ export function SiteQrCode({
     } catch {
       setCopied(false);
     }
+  }
+
+  async function handleShare() {
+    const shareTitle = HOME_METADATA_TITLE;
+    const shareText = HOME_METADATA_DESCRIPTION;
+    const whatsappFallbackUrl = `https://wa.me/?text=${encodeURIComponent(
+      `${shareTitle}\n${shareText}\n${targetUrl}`
+    )}`;
+
+    if (typeof navigator !== "undefined" && typeof navigator.share === "function") {
+      try {
+        await navigator.share({
+          title: shareTitle,
+          text: shareText,
+          url: targetUrl,
+        });
+        return;
+      } catch (error) {
+        if (error instanceof DOMException && error.name === "AbortError") {
+          return;
+        }
+      }
+    }
+
+    window.open(whatsappFallbackUrl, "_blank", "noopener,noreferrer");
   }
 
   const isDark = variant === "dark";
@@ -126,7 +155,7 @@ export function SiteQrCode({
           {targetUrl}
         </div>
 
-        {/* Copy & Open Buttons */}
+        {/* Copy & Share Buttons */}
         <div className="mt-3 flex flex-wrap items-center justify-center gap-2 sm:justify-start">
           <button
             type="button"
@@ -152,19 +181,18 @@ export function SiteQrCode({
             )}
           </button>
 
-          <a
-            href={targetUrl}
-            target="_blank"
-            rel="noopener noreferrer"
+          <button
+            type="button"
+            onClick={handleShare}
             className={`inline-flex items-center gap-1.5 rounded-xl border px-3.5 py-2 text-xs font-extrabold transition ${
               isDark
                 ? "border-white/20 bg-white/10 text-white hover:border-[#df9826] hover:text-[#f0b44a]"
                 : "border-[#cfd7e6] bg-[#f8fafe] text-[#132048] hover:border-[#df9826] hover:bg-[#fdf3df]"
             }`}
           >
-            <ExternalLinkIcon className="h-3.5 w-3.5" />
-            <span>فتح الرابط</span>
-          </a>
+            <ShareIcon className="h-3.5 w-3.5" />
+            <span>مشاركة</span>
+          </button>
         </div>
       </div>
     </div>

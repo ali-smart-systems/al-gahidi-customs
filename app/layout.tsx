@@ -7,6 +7,11 @@ import {
   SITE_CONFIG,
   SITE_URL,
 } from "@/lib/site-config";
+import {
+  HOME_METADATA_DESCRIPTION,
+  HOME_METADATA_TITLE,
+  buildAbsoluteUrl,
+} from "@/lib/seo";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { FloatingContactWidget } from "@/components/FloatingContactWidget";
@@ -34,11 +39,10 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: `${SITE_CONFIG.nameAr} | ${SITE_CONFIG.fullNameAr}`,
+    default: HOME_METADATA_TITLE,
     template: `%s | ${SITE_CONFIG.nameAr}`,
   },
-  description:
-    "مكتب الجهيدي للتخليص الجمركي ولخدمات اللوجستية المتكاملة (Al-Gahidi Customs Clearance) — المقر الرئيسي الحديدة شارع الميناء والفروع في جميع المنافذ والموانئ الجمركية المعتمدة: ميناء الحديدة، ميناء الصليف، مطار صنعاء الدولي، والمراكز الجمركية، مع تخصص متقدم في تخليص الأدوية والمستلزمات الطبية ومستلزمات طب الأسنان وتخليص مواد البناء والحديد والخشب والمصنعات.",
+  description: HOME_METADATA_DESCRIPTION,
   keywords: CORE_KEYWORDS,
   authors: [{ name: SITE_CONFIG.nameAr }],
   creator: SITE_CONFIG.nameAr,
@@ -70,11 +74,11 @@ export const metadata: Metadata = {
     locale: "ar_YE",
     url: SITE_URL,
     siteName: SITE_CONFIG.nameAr,
-    title: `${SITE_CONFIG.nameAr} | ${SITE_CONFIG.nameEn}`,
-    description: SITE_CONFIG.shortDescription,
+    title: HOME_METADATA_TITLE,
+    description: HOME_METADATA_DESCRIPTION,
     images: [
       {
-        url: LOGO_IMAGE.src,
+        url: buildAbsoluteUrl(LOGO_IMAGE.src),
         width: LOGO_IMAGE.width,
         height: LOGO_IMAGE.height,
         alt: LOGO_IMAGE.alt,
@@ -84,9 +88,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: `${SITE_CONFIG.nameAr} | ${SITE_CONFIG.nameEn}`,
-    description: SITE_CONFIG.shortDescription,
-    images: [LOGO_IMAGE.src],
+    title: HOME_METADATA_TITLE,
+    description: HOME_METADATA_DESCRIPTION,
+    images: [buildAbsoluteUrl(LOGO_IMAGE.src)],
   },
   robots: {
     index: true,

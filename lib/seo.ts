@@ -8,6 +8,12 @@ import {
 } from "./site-config";
 import type { PageFaqItem } from "./ports-data";
 
+export const HOME_METADATA_TITLE =
+  "الجهيدي للتخليص الجمركي | جميع المنافذ والموانئ المعتمدة";
+
+export const HOME_METADATA_DESCRIPTION =
+  "مكتب الجهيدي للتخليص الجمركي والخدمات اللوجستية في جميع المنافذ والموانئ المعتمدة. متخصصون في تخليص الأدوية والمستلزمات الطبية وطب الأسنان، ومواد البناء والحديد والخشب والمصنعات.";
+
 export function buildAbsoluteUrl(path: string): string {
   if (!path || path === "/") return SITE_URL;
   return `${SITE_URL}${path.startsWith("/") ? path : `/${path}`}`;
@@ -25,8 +31,14 @@ export function buildPageMetadata(params: {
     new Set([...(params.keywords ?? []), ...CORE_KEYWORDS])
   );
 
+  const resolvedTitle: Metadata["title"] = params.title.includes(
+    SITE_CONFIG.nameAr
+  )
+    ? { absolute: params.title }
+    : params.title;
+
   return {
-    title: params.title,
+    title: resolvedTitle,
     description: params.description,
     keywords: mergedKeywords,
     alternates: {

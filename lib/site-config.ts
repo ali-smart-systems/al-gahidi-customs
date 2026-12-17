@@ -9,10 +9,12 @@ export interface PhoneContact {
 }
 
 const rawSiteUrl = process.env.NEXT_PUBLIC_SITE_URL?.trim();
-export const SITE_URL =
-  rawSiteUrl && /^https?:\/\//i.test(rawSiteUrl)
-    ? rawSiteUrl.replace(/\/+$/, "")
-    : "https://algahidi-customs.com";
+export const SITE_URL = rawSiteUrl
+  ? (/^https?:\/\//i.test(rawSiteUrl)
+      ? rawSiteUrl
+      : `https://${rawSiteUrl}`
+    ).replace(/\/+$/, "")
+  : "https://al-gahidi-customs.vercel.app";
 
 export const LOGO_IMAGE = {
   src: "/images/al-gahidi-logo.jpg",
